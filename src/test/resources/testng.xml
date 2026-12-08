@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Crypto Dashboard Test Suite" verbose="1">
+    <test name="UI tests">
+        <classes>
+            <class name="com.praveen.crypto.ui.DashboardUiTest"/>
+        </classes>
+    </test>
+    <test name="API tests">
+        <classes>
+            <class name="com.praveen.crypto.api.JsonPlaceholderApiTest"/>
+        </classes>
+    </test>
+    <test name="BDD tests">
+        <classes>
+            <class name="com.praveen.crypto.bdd.RunCucumberTest"/>
+        </classes>
+    </test>
+</suite>

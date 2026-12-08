@@ -1,0 +1,4 @@
+target/
+.jenkins-home/
+*.log
+.DS_Store
